@@ -1,0 +1,6 @@
+/chat.md
+/chat.lock
+/chat-*.tmp
+/draft-*.md
+/archive/
+__pycache__/
